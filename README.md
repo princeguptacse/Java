@@ -1,19 +1,22 @@
-# Java OOP & Practice Programs
+# Java OOP & DSA Practice
 
-A collection of core Java object-oriented programming and fundamentals practice programs.
+A collection of core Java object-oriented programming and data structures & algorithms practice programs.
 
 ## Programs
 
-### 1. Bank Account Management (`Main.java`)
-Demonstrates core OOP principles in Java (`BankAccount` class, constructors, encapsulation of state, conditional validation, and console output):
-- `deposit(double amount)` — credits the account balance
-- `withdraw(double amount)` — debits the account if funds are sufficient, otherwise prints `"Insufficient balance!"`
-- `checkBalance()` — prints the current balance
-- `displayDetails()` — displays account number, holder name, and balance
+| File | Topic | Key Concepts |
+| :--- | :--- | :--- |
+| `Main.java` | Bank Account Management | Classes, constructors, encapsulation, deposit/withdrawal validation |
+| `StudentRecordSystem.java` | Student Grade & GPA Tracker | OOP modeling, `ArrayList`, average calculation, grade mapping |
+| `ArraySearchingSorting.java` | Searching & Sorting Algorithms | Merge Sort (`O(n log n)`), Binary Search (`O(log n)`), Two Sum (`HashMap`) |
+| `StackAndQueueDemo.java` | Stack & Bracket Matching | `ArrayDeque` stack, balanced parentheses & delimiter validation |
 
 ## Run Locally
 
 ```bash
-javac Main.java
+javac *.java
 java Main
+java StudentRecordSystem
+java ArraySearchingSorting
+java StackAndQueueDemo
 ```
